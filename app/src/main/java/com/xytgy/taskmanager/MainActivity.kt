@@ -58,7 +58,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
                 .padding(top = 24.dp, bottom = 8.dp)
         )
         Text(
-            text = "Nice work!",
+            text = "Nice work!111",
             fontSize = 16.sp,
             modifier = modifier
         )
